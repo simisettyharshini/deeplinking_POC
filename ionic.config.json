@@ -1,0 +1,7 @@
+{
+  "name": "deep-linking-poc",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
