@@ -11,6 +11,10 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'install',
+    loadChildren: () => import('./install/install.module').then( m => m.InstallPageModule)
+  },
 ];
 
 @NgModule({

@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Install</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <h2>App Opened via Referral</h2>
+
+  <p *ngIf="cid">CID: {{cid}}</p>
+
+  <ion-card *ngIf="data">
+    <ion-card-content>
+      {{data | json}}
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
